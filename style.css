@@ -1,0 +1,471 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.container{
+    max-width: 1240px;
+    width: 100%;
+    padding: 0 auto;
+    margin: 0 auto;
+}
+body{
+    background-color: #060A16;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 54px;
+}
+.header nav{
+    list-style: none;
+    display: flex;
+    gap: 48px;
+    align-items: center;
+}
+.header nav a{
+    color: white;
+    text-decoration: none;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+
+}
+.btns .b2{
+    background: linear-gradient(101.9deg, rgba(201, 34, 227, 0.4) 7.67%, rgba(153, 30, 234, 0.4) 52.66%, rgba(73, 23, 246, 0.4) 93.7%);
+
+}
+.header button{
+      padding: 12px 24px ;
+    border: none;
+    color: white;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+border-radius: 4px;
+}
+.btns {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+}
+.btns svg{
+    display: none;
+}
+.btns .b1{
+    background-color: transparent;
+    
+}
+
+.info h1{
+font-weight: 600;
+font-style: SemiBold;
+font-size: 60px;
+line-height: 82px;
+letter-spacing: 0%;
+
+}
+.info p{
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+.info .btns1 .b1{
+    background: linear-gradient(101.9deg, rgba(201, 34, 227, 0.4) 7.67%, rgba(153, 30, 234, 0.4) 52.66%, rgba(73, 23, 246, 0.4) 93.7%);
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+padding: 16px 32px;
+color: #ffffff;
+border: none;
+border-radius: 4px;
+}
+.info .btns1{
+    display: flex;
+    gap: 24px;
+    margin-top: 39px;
+    margin-bottom: 75px;
+}
+.info .btns1 .dbd{
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+background-color: transparent;
+border: none;
+display: flex;
+align-items: center;
+gap: 16px;
+}
+.info .btns1 button svg{
+    border: 2px solid #9725D6;
+    padding: 10px;
+    border-radius: 50%;
+}
+.info span{
+    color: #9725D6;
+}
+.info .gray{
+    width: 100%;
+    background: #FFFFFF21;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+.info .gray div{
+    padding: 24px 0px 24px 0px ;
+}
+.info{
+    max-width: 499px;
+    width: 100%;
+    color: #ffffff;
+}
+.hero{
+    display: flex;
+    justify-content: end;
+    gap: 182px;
+    margin-top: 115px;
+}
+.hero .i1{
+    position: absolute;
+    right: -50px;
+    top: -70px;
+}
+.hero .i2{
+    position: absolute;
+    top: -160px;
+    left: -70px;
+}
+.hero .i3{
+    position: absolute;
+    right: -50px;
+    bottom: 29px;
+
+}
+.hero .i4{
+    position: absolute;
+    top: -160px;
+    right: 238px;
+}
+.hero .dface{
+    position: relative;
+    margin-top: 162px;
+}
+
+.info .gray div h3{
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+line-height: 40px;
+letter-spacing: 0%;
+
+}
+.info .gray div h4{
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.hero .s2{
+   display: none;
+}
+.galeri>  .d123 .d1{
+    border: 2px solid #C522E4B5;
+     position: relative;
+}
+.galeri> .d123 .d2{
+    border: 2px solid #C522E4B5;
+     position: relative;
+}
+.galeri> .d123 .d3{
+    border: 2px solid #C522E4B5;
+    position: relative;
+}
+.galeri div .all{
+      display: flex;
+      gap: 18px;
+      padding: 24px;
+}
+.galeri .d123{
+    display: flex;
+    justify-content: center;
+    gap: 38px;
+}
+.galeri h2{
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #ffffff;
+padding:  115px 0px 56px 0px;
+}
+.galeri div .all .a3{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.galeri div h3{
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #ffffff;
+margin-left: 24px;
+margin-bottom: 40px;
+}
+.galeri div span{
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.galeri div svg{
+    position: absolute;
+    right: 20px;
+    bottom: 60px;
+}
+.galeri button{
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #ffffff;
+background: linear-gradient(107.64deg, rgba(200, 34, 228, 0.3) 19.89%, rgba(87, 25, 244, 0.3) 89.77%);
+padding: 16px 32px;
+border: none;
+border-radius: 4px;
+margin-top: 48px;
+
+}
+.galeri{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.worker{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+#worker{
+    margin-top: 117px;
+    margin-bottom: 149px;
+}
+.worker .w1{
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+    margin-bottom: 36px;
+}
+.worker .w2{
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+}
+.worker h2{
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #ffffff;
+margin-bottom: 56px;
+text-align: center;
+}
+.worker .w1 div{
+    backdrop-filter: blur(4px);
+    background: #D9D9D914;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.worker .w2 div{
+    backdrop-filter: blur(4px);
+    background: #D9D9D914;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.worker .w1 .work2{
+   background: linear-gradient(104.35deg, rgba(179, 33, 231, 0.4) 29.82%, rgba(105, 27, 242, 0.4) 97.24%);
+ 
+}
+.worker .w1 div h5{
+    padding: 37px 51px 37px 0px;
+}
+.worker .w2 div h5{
+    padding: 37px 51px 37px 0px;
+}
+.worker .w1 div img{
+    padding: 24px 0px 24px 24px;
+}
+.worker .w2 div img{
+    padding: 24px 0px 24px 24px;
+}
+.worker .w1 div span{
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.worker .w2 div span{
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.footer{
+    color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+}
+.footer h5{
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+padding-bottom: 24px;
+}
+.footer span{
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+padding-bottom: 24px;
+}
+.footer p{
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+padding-bottom: 32px;
+}
+.footer .icon{
+    display: flex;
+    gap: 20px;
+} 
+.footer input{
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    border-right: transparent;
+    padding: 15px 150px 15px 16px;
+    outline: none;
+    color: #ffffff;
+}
+.d4{
+    position: relative;
+}
+.footer button{
+    padding: 10px;
+    border: 2px solid #C522E4B5;
+border-radius: 4px;
+background-color: #060A16;
+position: absolute;
+right: 0px;
+}
+
+@media(max-width:1124px){
+    .hero{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .galeri .d123{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media(max-width:1024px){
+   .btns svg{
+    display: block;
+    margin-left: 20px;
+   }
+   .header nav{
+    display: none;
+   }
+   .w1,.w2{
+     overflow-x: scroll;
+     width: 100%;
+   }
+   footer{
+   
+    .d2,.d3{
+        display: none;
+    }
+   }
+}
+@media(max-width:768px){
+    
+}
+@media(max-width:640px){
+    .dface{
+       display: none;
+        
+    }
+    .hero .s2{
+        display: block;
+        width: 500px;
+    }
+    .galeri {
+        .d123{
+             margin: 0px;
+        }
+        .h2{
+            margin: 0px;
+        }
+       
+
+    }
+     .footer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        .d1{
+            margin-bottom: 50px;
+        }
+    }
+}
+@media(max-width:480px){
+    .header button{
+      
+       font-size: 13px;
+    }
+    .hero .s2{
+        width: 400px;
+    }
+    .hero .info h1{
+        font-size: 50px;
+    }
+}
